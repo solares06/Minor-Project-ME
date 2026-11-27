@@ -1,0 +1,361 @@
+Year,Scenario,Probability,Vehicle_Class,Chemistry,EOL_Volume
+2021,Base,0.5,2 and 3 wheelers,LFP,19189
+2021,Base,0.5,2 and 3 wheelers,NMC,44776
+2021,Base,0.5,Buses,LFP,90
+2021,Base,0.5,Buses,NMC,211
+2021,Base,0.5,Cars,LFP,315
+2021,Base,0.5,Cars,NMC,737
+2021,Base,0.5,Vans,LFP,28
+2021,Base,0.5,Vans,NMC,66
+2021,Optimistic,0.25,2 and 3 wheelers,LFP,26532
+2021,Optimistic,0.25,2 and 3 wheelers,NMC,61908
+2021,Optimistic,0.25,Buses,LFP,125
+2021,Optimistic,0.25,Buses,NMC,292
+2021,Optimistic,0.25,Cars,LFP,436
+2021,Optimistic,0.25,Cars,NMC,1019
+2021,Optimistic,0.25,Vans,LFP,39
+2021,Optimistic,0.25,Vans,NMC,91
+2021,Pessimistic,0.25,2 and 3 wheelers,LFP,12042
+2021,Pessimistic,0.25,2 and 3 wheelers,NMC,28099
+2021,Pessimistic,0.25,Buses,LFP,56
+2021,Pessimistic,0.25,Buses,NMC,132
+2021,Pessimistic,0.25,Cars,LFP,198
+2021,Pessimistic,0.25,Cars,NMC,462
+2021,Pessimistic,0.25,Vans,LFP,17
+2021,Pessimistic,0.25,Vans,NMC,41
+2022,Base,0.5,2 and 3 wheelers,LFP,224864
+2022,Base,0.5,2 and 3 wheelers,NMC,490350
+2022,Base,0.5,Buses,LFP,559
+2022,Base,0.5,Buses,NMC,1142
+2022,Base,0.5,Cars,LFP,2711
+2022,Base,0.5,Cars,NMC,5761
+2022,Base,0.5,Vans,LFP,243
+2022,Base,0.5,Vans,NMC,516
+2022,Optimistic,0.25,2 and 3 wheelers,LFP,310076
+2022,Optimistic,0.25,2 and 3 wheelers,NMC,676959
+2022,Optimistic,0.25,Buses,LFP,769
+2022,Optimistic,0.25,Buses,NMC,1575
+2022,Optimistic,0.25,Cars,LFP,3735
+2022,Optimistic,0.25,Cars,NMC,7949
+2022,Optimistic,0.25,Vans,LFP,335
+2022,Optimistic,0.25,Vans,NMC,713
+2022,Pessimistic,0.25,2 and 3 wheelers,LFP,141570
+2022,Pessimistic,0.25,2 and 3 wheelers,NMC,308276
+2022,Pessimistic,0.25,Buses,LFP,353
+2022,Pessimistic,0.25,Buses,NMC,719
+2022,Pessimistic,0.25,Cars,LFP,1709
+2022,Pessimistic,0.25,Cars,NMC,3624
+2022,Pessimistic,0.25,Vans,LFP,153
+2022,Pessimistic,0.25,Vans,NMC,325
+2023,Base,0.5,2 and 3 wheelers,LFP,968739
+2023,Base,0.5,2 and 3 wheelers,NMC,1850144
+2023,Base,0.5,Buses,LFP,1695
+2023,Base,0.5,Buses,NMC,2918
+2023,Base,0.5,Cars,LFP,10136
+2023,Base,0.5,Cars,NMC,18668
+2023,Base,0.5,Vans,LFP,902
+2023,Base,0.5,Vans,NMC,1658
+2023,Optimistic,0.25,2 and 3 wheelers,LFP,1328394
+2023,Optimistic,0.25,2 and 3 wheelers,NMC,2545672
+2023,Optimistic,0.25,Buses,LFP,2314
+2023,Optimistic,0.25,Buses,NMC,4003
+2023,Optimistic,0.25,Cars,LFP,13875
+2023,Optimistic,0.25,Cars,NMC,25660
+2023,Optimistic,0.25,Vans,LFP,1235
+2023,Optimistic,0.25,Vans,NMC,2280
+2023,Pessimistic,0.25,2 and 3 wheelers,LFP,615021
+2023,Pessimistic,0.25,2 and 3 wheelers,NMC,1168722
+2023,Pessimistic,0.25,Buses,LFP,1085
+2023,Pessimistic,0.25,Buses,NMC,1853
+2023,Pessimistic,0.25,Cars,LFP,6453
+2023,Pessimistic,0.25,Cars,NMC,11812
+2023,Pessimistic,0.25,Vans,LFP,574
+2023,Pessimistic,0.25,Vans,NMC,1049
+2024,Base,0.5,2 and 3 wheelers,LFP,2611968
+2024,Base,0.5,2 and 3 wheelers,NMC,4258871
+2024,Base,0.5,Buses,LFP,3739
+2024,Base,0.5,Buses,NMC,5416
+2024,Base,0.5,Cars,LFP,26359
+2024,Base,0.5,Cars,NMC,42091
+2024,Base,0.5,Vans,LFP,2315
+2024,Base,0.5,Vans,NMC,3672
+2024,Optimistic,0.25,2 and 3 wheelers,LFP,3553041
+2024,Optimistic,0.25,2 and 3 wheelers,NMC,5831397
+2024,Optimistic,0.25,Buses,LFP,5054
+2024,Optimistic,0.25,Buses,NMC,7385
+2024,Optimistic,0.25,Cars,LFP,35803
+2024,Optimistic,0.25,Cars,NMC,57592
+2024,Optimistic,0.25,Vans,LFP,3143
+2024,Optimistic,0.25,Vans,NMC,5023
+2024,Pessimistic,0.25,2 and 3 wheelers,LFP,1683192
+2024,Pessimistic,0.25,2 and 3 wheelers,NMC,2713360
+2024,Pessimistic,0.25,Buses,LFP,2441
+2024,Pessimistic,0.25,Buses,NMC,3477
+2024,Pessimistic,0.25,Cars,LFP,17039
+2024,Pessimistic,0.25,Cars,NMC,26857
+2024,Pessimistic,0.25,Vans,LFP,1497
+2024,Pessimistic,0.25,Vans,NMC,2344
+2025,Base,0.5,2 and 3 wheelers,LFP,5212085
+2025,Base,0.5,2 and 3 wheelers,NMC,6988756
+2025,Base,0.5,Buses,LFP,6820
+2025,Base,0.5,Buses,NMC,8304
+2025,Base,0.5,Cars,LFP,55585
+2025,Base,0.5,Cars,NMC,77208
+2025,Base,0.5,Vans,LFP,4780
+2025,Base,0.5,Vans,NMC,6535
+2025,Optimistic,0.25,2 and 3 wheelers,LFP,7014771
+2025,Optimistic,0.25,2 and 3 wheelers,NMC,9502817
+2025,Optimistic,0.25,Buses,LFP,9122
+2025,Optimistic,0.25,Buses,NMC,11250
+2025,Optimistic,0.25,Cars,LFP,74873
+2025,Optimistic,0.25,Cars,NMC,105138
+2025,Optimistic,0.25,Vans,LFP,6433
+2025,Optimistic,0.25,Vans,NMC,8894
+2025,Pessimistic,0.25,2 and 3 wheelers,LFP,3428009
+2025,Pessimistic,0.25,2 and 3 wheelers,NMC,4510578
+2025,Pessimistic,0.25,Buses,LFP,4539
+2025,Pessimistic,0.25,Buses,NMC,5398
+2025,Pessimistic,0.25,Cars,LFP,36513
+2025,Pessimistic,0.25,Cars,NMC,49714
+2025,Pessimistic,0.25,Vans,LFP,3144
+2025,Pessimistic,0.25,Vans,NMC,4213
+2026,Base,0.5,2 and 3 wheelers,LFP,8376471
+2026,Base,0.5,2 and 3 wheelers,NMC,8785141
+2026,Base,0.5,Buses,LFP,10922
+2026,Base,0.5,Buses,NMC,11162
+2026,Base,0.5,Cars,LFP,101728
+2026,Base,0.5,Cars,NMC,123414
+2026,Base,0.5,Vans,LFP,8496
+2026,Base,0.5,Vans,NMC,9996
+2026,Optimistic,0.25,2 and 3 wheelers,LFP,11123281
+2026,Optimistic,0.25,2 and 3 wheelers,NMC,11823209
+2026,Optimistic,0.25,Buses,LFP,14449
+2026,Optimistic,0.25,Buses,NMC,15014
+2026,Optimistic,0.25,Cars,LFP,135865
+2026,Optimistic,0.25,Cars,NMC,167231
+2026,Optimistic,0.25,Vans,LFP,11331
+2026,Optimistic,0.25,Vans,NMC,13527
+2026,Pessimistic,0.25,2 and 3 wheelers,LFP,5648305
+2026,Pessimistic,0.25,2 and 3 wheelers,NMC,5780033
+2026,Pessimistic,0.25,Buses,LFP,7415
+2026,Pessimistic,0.25,Buses,NMC,7353
+2026,Pessimistic,0.25,Cars,LFP,67885
+2026,Pessimistic,0.25,Cars,NMC,80209
+2026,Pessimistic,0.25,Vans,LFP,5685
+2026,Pessimistic,0.25,Vans,NMC,6512
+2027,Base,0.5,2 and 3 wheelers,LFP,11626382
+2027,Base,0.5,2 and 3 wheelers,NMC,9087874
+2027,Base,0.5,Buses,LFP,15970
+2027,Base,0.5,Buses,NMC,13588
+2027,Base,0.5,Cars,LFP,168176
+2027,Base,0.5,Cars,NMC,178167
+2027,Base,0.5,Vans,LFP,13538
+2027,Base,0.5,Vans,NMC,13600
+2027,Optimistic,0.25,2 and 3 wheelers,LFP,15185786
+2027,Optimistic,0.25,2 and 3 wheelers,NMC,12048484
+2027,Optimistic,0.25,Buses,LFP,20861
+2027,Optimistic,0.25,Buses,NMC,18124
+2027,Optimistic,0.25,Cars,LFP,222532
+2027,Optimistic,0.25,Cars,NMC,240132
+2027,Optimistic,0.25,Vans,LFP,17865
+2027,Optimistic,0.25,Vans,NMC,18285
+2027,Pessimistic,0.25,2 and 3 wheelers,LFP,8072543
+2027,Pessimistic,0.25,2 and 3 wheelers,NMC,6146039
+2027,Pessimistic,0.25,Buses,LFP,11084
+2027,Pessimistic,0.25,Buses,NMC,9091
+2027,Pessimistic,0.25,Cars,LFP,114124
+2027,Pessimistic,0.25,Cars,NMC,116957
+2027,Pessimistic,0.25,Vans,LFP,9230
+2027,Pessimistic,0.25,Vans,NMC,8968
+2028,Base,0.5,2 and 3 wheelers,LFP,14808517
+2028,Base,0.5,2 and 3 wheelers,NMC,8469803
+2028,Base,0.5,Buses,LFP,21808
+2028,Base,0.5,Buses,NMC,15308
+2028,Base,0.5,Cars,LFP,257143
+2028,Base,0.5,Cars,NMC,237070
+2028,Base,0.5,Vans,LFP,19823
+2028,Base,0.5,Vans,NMC,16804
+2028,Optimistic,0.25,2 and 3 wheelers,LFP,18979054
+2028,Optimistic,0.25,2 and 3 wheelers,NMC,11011612
+2028,Optimistic,0.25,Buses,LFP,28095
+2028,Optimistic,0.25,Buses,NMC,20215
+2028,Optimistic,0.25,Cars,LFP,336832
+2028,Optimistic,0.25,Cars,NMC,317622
+2028,Optimistic,0.25,Vans,LFP,25852
+2028,Optimistic,0.25,Vans,NMC,22417
+2028,Pessimistic,0.25,2 and 3 wheelers,LFP,10616156
+2028,Pessimistic,0.25,2 and 3 wheelers,NMC,5928330
+2028,Pessimistic,0.25,Buses,LFP,15506
+2028,Pessimistic,0.25,Buses,NMC,10430
+2028,Pessimistic,0.25,Cars,LFP,177670
+2028,Pessimistic,0.25,Cars,NMC,157353
+2028,Pessimistic,0.25,Vans,LFP,13801
+2028,Pessimistic,0.25,Vans,NMC,11241
+2029,Base,0.5,2 and 3 wheelers,LFP,18036288
+2029,Base,0.5,2 and 3 wheelers,NMC,7729543
+2029,Base,0.5,Buses,LFP,28264
+2029,Base,0.5,Buses,NMC,16296
+2029,Base,0.5,Cars,LFP,369230
+2029,Base,0.5,Cars,NMC,294857
+2029,Base,0.5,Vans,LFP,27144
+2029,Base,0.5,Vans,NMC,19175
+2029,Optimistic,0.25,2 and 3 wheelers,LFP,22654716
+2029,Optimistic,0.25,2 and 3 wheelers,NMC,9829043
+2029,Optimistic,0.25,Buses,LFP,35871
+2029,Optimistic,0.25,Buses,NMC,21256
+2029,Optimistic,0.25,Cars,LFP,478399
+2029,Optimistic,0.25,Cars,NMC,392337
+2029,Optimistic,0.25,Vans,LFP,34937
+2029,Optimistic,0.25,Vans,NMC,25334
+2029,Pessimistic,0.25,2 and 3 wheelers,LFP,13366378
+2029,Pessimistic,0.25,2 and 3 wheelers,NMC,5614947
+2029,Pessimistic,0.25,Buses,LFP,20620
+2029,Pessimistic,0.25,Buses,NMC,11350
+2029,Pessimistic,0.25,Cars,LFP,260091
+2029,Pessimistic,0.25,Cars,NMC,198210
+2029,Pessimistic,0.25,Vans,LFP,19338
+2029,Pessimistic,0.25,Vans,NMC,13055
+2030,Base,0.5,2 and 3 wheelers,LFP,21446267
+2030,Base,0.5,2 and 3 wheelers,NMC,7257207
+2030,Base,0.5,Buses,LFP,35220
+2030,Base,0.5,Buses,NMC,16735
+2030,Base,0.5,Cars,LFP,503560
+2030,Base,0.5,Cars,NMC,346587
+2030,Base,0.5,Vans,LFP,35261
+2030,Base,0.5,Vans,NMC,20556
+2030,Optimistic,0.25,2 and 3 wheelers,LFP,26396732
+2030,Optimistic,0.25,2 and 3 wheelers,NMC,9016594
+2030,Optimistic,0.25,Buses,LFP,43992
+2030,Optimistic,0.25,Buses,NMC,21499
+2030,Optimistic,0.25,Cars,LFP,644767
+2030,Optimistic,0.25,Cars,NMC,457389
+2030,Optimistic,0.25,Vans,LFP,44729
+2030,Optimistic,0.25,Vans,NMC,26828
+2030,Pessimistic,0.25,2 and 3 wheelers,LFP,16433961
+2030,Pessimistic,0.25,2 and 3 wheelers,NMC,5477134
+2030,Pessimistic,0.25,Buses,LFP,26400
+2030,Pessimistic,0.25,Buses,NMC,11974
+2030,Pessimistic,0.25,Cars,LFP,362133
+2030,Pessimistic,0.25,Cars,NMC,236535
+2030,Pessimistic,0.25,Vans,LFP,25754
+2030,Pessimistic,0.25,Vans,NMC,14305
+2031,Base,0.5,2 and 3 wheelers,LFP,25092044
+2031,Base,0.5,2 and 3 wheelers,NMC,7187101
+2031,Base,0.5,Buses,LFP,42639
+2031,Base,0.5,Buses,NMC,16936
+2031,Base,0.5,Cars,LFP,658244
+2031,Base,0.5,Cars,NMC,388872
+2031,Base,0.5,Vans,LFP,43987
+2031,Base,0.5,Vans,NMC,21111
+2031,Optimistic,0.25,2 and 3 wheelers,LFP,30285215
+2031,Optimistic,0.25,2 and 3 wheelers,NMC,8723805
+2031,Optimistic,0.25,Buses,LFP,52375
+2031,Optimistic,0.25,Buses,NMC,21359
+2031,Optimistic,0.25,Cars,LFP,832100
+2031,Optimistic,0.25,Cars,NMC,508036
+2031,Optimistic,0.25,Vans,LFP,54926
+2031,Optimistic,0.25,Vans,NMC,27131
+2031,Pessimistic,0.25,2 and 3 wheelers,LFP,19858667
+2031,Pessimistic,0.25,2 and 3 wheelers,NMC,5636299
+2031,Pessimistic,0.25,Buses,LFP,32856
+2031,Pessimistic,0.25,Buses,NMC,12508
+2031,Pessimistic,0.25,Cars,LFP,483921
+2031,Pessimistic,0.25,Cars,NMC,270308
+2031,Pessimistic,0.25,Vans,LFP,32992
+2031,Pessimistic,0.25,Vans,NMC,15098
+2032,Base,0.5,2 and 3 wheelers,LFP,28999595
+2032,Base,0.5,2 and 3 wheelers,NMC,7577125
+2032,Base,0.5,Buses,LFP,50554
+2032,Base,0.5,Buses,NMC,17223
+2032,Base,0.5,Cars,LFP,831062
+2032,Base,0.5,Cars,NMC,420805
+2032,Base,0.5,Vans,LFP,53249
+2032,Base,0.5,Vans,NMC,21250
+2032,Optimistic,0.25,2 and 3 wheelers,LFP,34352031
+2032,Optimistic,0.25,2 and 3 wheelers,NMC,8996955
+2032,Optimistic,0.25,Buses,LFP,61039
+2032,Optimistic,0.25,Buses,NMC,21264
+2032,Optimistic,0.25,Cars,LFP,1036187
+2032,Optimistic,0.25,Cars,NMC,542936
+2032,Optimistic,0.25,Vans,LFP,65390
+2032,Optimistic,0.25,Vans,NMC,26794
+2032,Pessimistic,0.25,2 and 3 wheelers,LFP,23647855
+2032,Pessimistic,0.25,2 and 3 wheelers,NMC,6155706
+2032,Pessimistic,0.25,Buses,LFP,40033
+2032,Pessimistic,0.25,Buses,NMC,13177
+2032,Pessimistic,0.25,Cars,LFP,625276
+2032,Pessimistic,0.25,Cars,NMC,299088
+2032,Pessimistic,0.25,Vans,LFP,41048
+2032,Pessimistic,0.25,Vans,NMC,15700
+2033,Base,0.5,2 and 3 wheelers,LFP,33257621
+2033,Base,0.5,2 and 3 wheelers,NMC,8391689
+2033,Base,0.5,Buses,LFP,59047
+2033,Base,0.5,Buses,NMC,17857
+2033,Base,0.5,Cars,LFP,1020188
+2033,Base,0.5,Cars,NMC,444242
+2033,Base,0.5,Vans,LFP,63086
+2033,Base,0.5,Vans,NMC,21450
+2033,Optimistic,0.25,2 and 3 wheelers,LFP,38688635
+2033,Optimistic,0.25,2 and 3 wheelers,NMC,9768121
+2033,Optimistic,0.25,Buses,LFP,70076
+2033,Optimistic,0.25,Buses,NMC,21549
+2033,Optimistic,0.25,Cars,LFP,1253498
+2033,Optimistic,0.25,Cars,NMC,564494
+2033,Optimistic,0.25,Vans,LFP,76146
+2033,Optimistic,0.25,Vans,NMC,26459
+2033,Pessimistic,0.25,2 and 3 wheelers,LFP,27859703
+2033,Pessimistic,0.25,2 and 3 wheelers,NMC,7023081
+2033,Pessimistic,0.25,Buses,LFP,47998
+2033,Pessimistic,0.25,Buses,NMC,14159
+2033,Pessimistic,0.25,Cars,LFP,786099
+2033,Pessimistic,0.25,Cars,NMC,324214
+2033,Pessimistic,0.25,Vans,LFP,49975
+2033,Pessimistic,0.25,Vans,NMC,16430
+2034,Base,0.5,2 and 3 wheelers,LFP,37965225
+2034,Base,0.5,2 and 3 wheelers,NMC,9501886
+2034,Base,0.5,Buses,LFP,68221
+2034,Base,0.5,Buses,NMC,18985
+2034,Base,0.5,Cars,LFP,1224715
+2034,Base,0.5,Cars,NMC,463281
+2034,Base,0.5,Vans,LFP,73611
+2034,Base,0.5,Vans,NMC,22103
+2034,Optimistic,0.25,2 and 3 wheelers,LFP,43412686
+2034,Optimistic,0.25,2 and 3 wheelers,NMC,10866252
+2034,Optimistic,0.25,Buses,LFP,79621
+2034,Optimistic,0.25,Buses,NMC,22404
+2034,Optimistic,0.25,Cars,LFP,1481993
+2034,Optimistic,0.25,Cars,NMC,578136
+2034,Optimistic,0.25,Vans,LFP,87331
+2034,Optimistic,0.25,Vans,NMC,26635
+2034,Pessimistic,0.25,2 and 3 wheelers,LFP,32554844
+2034,Pessimistic,0.25,2 and 3 wheelers,NMC,8146726
+2034,Pessimistic,0.25,Buses,LFP,56814
+2034,Pessimistic,0.25,Buses,NMC,15562
+2034,Pessimistic,0.25,Cars,LFP,966638
+2034,Pessimistic,0.25,Cars,NMC,348491
+2034,Pessimistic,0.25,Vans,LFP,59859
+2034,Pessimistic,0.25,Vans,NMC,17561
+2035,Base,0.5,2 and 3 wheelers,LFP,43148844
+2035,Base,0.5,2 and 3 wheelers,NMC,10787941
+2035,Base,0.5,Buses,LFP,78171
+2035,Base,0.5,Buses,NMC,20652
+2035,Base,0.5,Cars,LFP,1444845
+2035,Base,0.5,Cars,NMC,483126
+2035,Base,0.5,Vans,LFP,84965
+2035,Base,0.5,Vans,NMC,23432
+2035,Optimistic,0.25,2 and 3 wheelers,LFP,48580122
+2035,Optimistic,0.25,2 and 3 wheelers,NMC,12145931
+2035,Optimistic,0.25,Buses,LFP,89807
+2035,Optimistic,0.25,Buses,NMC,23881
+2035,Optimistic,0.25,Cars,LFP,1721390
+2035,Optimistic,0.25,Cars,NMC,590748
+2035,Optimistic,0.25,Vans,LFP,99127
+2035,Optimistic,0.25,Vans,NMC,27605
+2035,Pessimistic,0.25,2 and 3 wheelers,LFP,37732587
+2035,Pessimistic,0.25,2 and 3 wheelers,NMC,9433702
+2035,Pessimistic,0.25,Buses,LFP,66539
+2035,Pessimistic,0.25,Buses,NMC,17423
+2035,Pessimistic,0.25,Cars,LFP,1167587
+2035,Pessimistic,0.25,Cars,NMC,375463
+2035,Pessimistic,0.25,Vans,LFP,70792
+2035,Pessimistic,0.25,Vans,NMC,19253

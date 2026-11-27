@@ -1,0 +1,24 @@
+# Environments
+venv/
+venv_win/
+env/
+.env
+
+# Office temporary lock files
+~$*.docx
+~$*.xlsx
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Data and Models
+# (We exclude raw data and models as they can be large, but track scripts and docs)
+data/raw/
+models/

@@ -1,0 +1,86 @@
+======================================================================
+STATE-LEVEL SMIP OPTIMIZATION RESULTS (Year 2030, INR)
+======================================================================
+Status: Optimal
+Objective Value (Expected Cost): ₹-21,335,639,308
+  = ₹-2133.56 Crore
+
+--- FIRST STAGE: FACILITY DECISIONS ---
+  [CLOSED] Delhi_NCR: Capacity = 0 batteries
+  [OPEN] Chennai: Capacity = 7,856,817 batteries
+  [CLOSED] Pune: Capacity = 0 batteries
+  [CLOSED] Hyderabad: Capacity = 0 batteries
+  [OPEN] Ahmedabad: Capacity = 18,512,255 batteries
+  [OPEN] Kolkata: Capacity = 4,175,854 batteries
+
+--- SECOND STAGE: SCENARIO RECOURSE ---
+
+  Scenario: S1 (Prob: 0.2074)
+    Formal Recycling:          29,057,362 batteries
+    Informal Sector Loss:               0 batteries
+    Informal Loss Rate:   0.0%
+    Top State→Facility Flows:
+      UP → Ahmedabad     :    5,674,753
+      MH → Ahmedabad     :    4,285,567
+      TN → Chennai       :    3,106,080
+      GJ → Ahmedabad     :    2,811,438
+      KA → Chennai       :    2,738,694
+      MP → Ahmedabad     :    2,461,432
+      RJ → Ahmedabad     :    2,377,502
+      BR → Kolkata       :    2,116,915
+
+  Scenario: S2 (Prob: 0.1998)
+    Formal Recycling:          29,236,929 batteries
+    Informal Sector Loss:               0 batteries
+    Informal Loss Rate:   0.0%
+    Top State→Facility Flows:
+      UP → Ahmedabad     :    5,709,821
+      MH → Ahmedabad     :    4,312,050
+      TN → Chennai       :    3,125,275
+      GJ → Ahmedabad     :    2,828,812
+      KA → Chennai       :    2,755,619
+      MP → Ahmedabad     :    2,476,643
+      RJ → Ahmedabad     :    2,392,195
+      BR → Kolkata       :    2,129,997
+
+  Scenario: S3 (Prob: 0.1881)
+    Formal Recycling:          29,361,619 batteries
+    Informal Sector Loss:               0 batteries
+    Informal Loss Rate:   0.0%
+    Top State→Facility Flows:
+      UP → Ahmedabad     :    5,734,173
+      MH → Ahmedabad     :    4,330,441
+      TN → Chennai       :    3,138,604
+      GJ → Ahmedabad     :    2,840,876
+      KA → Chennai       :    2,767,371
+      MP → Ahmedabad     :    2,487,206
+      RJ → Ahmedabad     :    2,402,397
+      BR → Kolkata       :    2,139,081
+
+  Scenario: S4 (Prob: 0.1893)
+    Formal Recycling:          29,876,259 batteries
+    Informal Sector Loss:               0 batteries
+    Informal Loss Rate:   0.0%
+    Top State→Facility Flows:
+      UP → Ahmedabad     :    5,834,679
+      MH → Ahmedabad     :    4,406,343
+      TN → Chennai       :    3,193,616
+      GJ → Ahmedabad     :    2,890,670
+      KA → Chennai       :    2,815,876
+      MP → Ahmedabad     :    2,530,801
+      RJ → Ahmedabad     :    2,444,505
+      BR → Kolkata       :    2,176,574
+
+  Scenario: S5 (Prob: 0.2154)
+    Formal Recycling:          30,544,927 batteries
+    Informal Sector Loss:               0 batteries
+    Informal Loss Rate:   0.0%
+    Top State→Facility Flows:
+      UP → Ahmedabad     :    5,965,266
+      MH → Ahmedabad     :    4,504,962
+      TN → Chennai       :    3,265,093
+      GJ → Ahmedabad     :    2,955,367
+      KA → Chennai       :    2,878,899
+      MP → Ahmedabad     :    2,587,443
+      RJ → Ahmedabad     :    2,499,217
+      BR → Kolkata       :    2,225,288

@@ -1,0 +1,30 @@
+=== SMIP OPTIMIZATION RESULTS ===
+Status: Optimal
+Objective Value (Expected Cost): $-225,614,342.84
+
+--- FIRST STAGE DECISIONS (Here-and-Now) ---
+[OPEN] Facility: Delhi_NCR | Designed Capacity: 7,636,232 batteries
+[OPEN] Facility: Chennai_Hub | Designed Capacity: 13,745,217 batteries
+[OPEN] Facility: Pune_Hub | Designed Capacity: 9,163,478 batteries
+
+--- SECOND STAGE RECOURSE SUMMARY ---
+
+Scenario: S1 (Prob: 0.2074)
+  Processed in Formal Recycling: 29,057,362 batteries
+  Lost to Informal Sector:       0 batteries
+
+Scenario: S2 (Prob: 0.1998)
+  Processed in Formal Recycling: 29,236,929 batteries
+  Lost to Informal Sector:       0 batteries
+
+Scenario: S3 (Prob: 0.1881)
+  Processed in Formal Recycling: 29,361,619 batteries
+  Lost to Informal Sector:       0 batteries
+
+Scenario: S4 (Prob: 0.1893)
+  Processed in Formal Recycling: 29,876,259 batteries
+  Lost to Informal Sector:       0 batteries
+
+Scenario: S5 (Prob: 0.2154)
+  Processed in Formal Recycling: 30,544,927 batteries
+  Lost to Informal Sector:       0 batteries
